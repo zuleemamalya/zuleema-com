@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuleema Isaac | Work faster and earn more with AI</title>
+<meta name="description" content="Former salon owner who traded silk presses for business processes. Now I run Isaac & Co., an AI firm, and teach founders and professionals how to work faster and earn more with AI.">
+<meta property="og:title" content="Zuleema Isaac">
+<meta property="og:description" content="AI for founders and professionals who want to work faster and earn more.">
+<meta property="og:image" content="/images/hero.jpg">
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%231C1F2E'/><text x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23C9A84C'>z</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FBF6EA;--navy:#1C1F2E;--gold:#C9A84C;--goldink:#8A6D1F;--soft:rgba(28,31,46,.72);--line:rgba(28,31,46,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--navy);font:16px/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.disp{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em}
+.it{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;text-transform:none;letter-spacing:0}
+.label{font-family:Anton,sans-serif;text-transform:uppercase;font-size:.78rem;letter-spacing:.08em}
+/* bar */
+.bar{background:var(--navy);color:var(--ivory);text-align:center;padding:9px 16px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.bar a{color:var(--gold);text-decoration:none;margin-left:6px}
+nav{background:var(--ivory);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.3rem;text-decoration:none;letter-spacing:.02em}
+.logo small{font-family:"DM Sans";font-size:.6rem;letter-spacing:.14em;color:var(--goldink);margin-right:6px;vertical-align:middle}
+.menu{display:none;gap:22px}
+.menu a{font-family:Anton,sans-serif;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em;text-decoration:none}
+.menu a:hover{color:var(--goldink)}
+@media(min-width:820px){.menu{display:flex}}
+.cta{display:inline-block;background:var(--navy);color:var(--ivory);font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:.9rem;padding:14px 22px;border-radius:999px;text-decoration:none;transition:transform .15s}
+.cta:hover{transform:translateY(-1px)}
+.cta.gold{background:var(--gold);color:var(--navy)}
+.cta.sm{padding:9px 16px;font-size:.78rem}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:var(--ivory);overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,31,46,.15) 0%,rgba(28,31,46,.25) 45%,rgba(28,31,46,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:48px;width:100%}
+.hero h1{font-size:clamp(3.6rem,13vw,10rem)}
+.hero h1 .it{font-size:.82em;color:var(--gold)}
+.notes{display:flex;flex-wrap:wrap;gap:10px 22px;margin:18px 0 26px}
+.notes span{display:flex;align-items:center;gap:8px}
+.notes span:before{content:"↘";color:var(--gold);font-size:1.1rem}
+.hero p.tag{max-width:46ch;font-size:1.08rem;opacity:.95}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(min-width:860px){.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(28,31,46,.75) 0%,rgba(28,31,46,.35) 40%,rgba(28,31,46,0) 60%)}.hero img.bg{object-position:right center}.hero .wrap{max-width:1120px}.hero h1{font-size:clamp(5rem,9vw,8.5rem)}.hero p.tag,.notes{max-width:520px}}
+/* marquee */
+.marquee{background:var(--gold);color:var(--navy);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marquee div{display:inline-block;animation:run 28s linear infinite;font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.25rem;letter-spacing:.04em}
+@keyframes run{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+section{padding:80px 0}
+h2.disp{font-size:clamp(2.6rem,8vw,5.2rem)}
+h2 .it{color:var(--goldink);font-size:.85em}
+/* intro */
+.intro{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.intro{grid-template-columns:1fr 1fr}}
+.intro p{font-size:1.08rem}
+.intro p+p{margin-top:14px}
+.big{font-size:1.35rem!important;line-height:1.45}
+.frame{border-radius:6px;overflow:hidden;aspect-ratio:3/4}
+.frame img{width:100%;height:100%;object-fit:cover}
+/* moves */
+.moves{background:var(--navy);color:var(--ivory)}
+.moves h2 .it{color:var(--gold)}
+.mv{display:grid;gap:18px;margin-top:36px}
+@media(min-width:860px){.mv{grid-template-columns:repeat(3,1fr)}}
+.mv a{display:flex;flex-direction:column;border:1px solid rgba(251,246,234,.16);border-radius:6px;overflow:hidden;text-decoration:none;transition:border-color .15s}
+.mv a:hover{border-color:var(--gold)}
+.mv .ph{aspect-ratio:4/3;overflow:hidden}
+.mv .ph img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.mv .tx{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.mv .num{font-family:Anton,sans-serif;color:var(--gold);font-size:2.4rem;line-height:1}
+.mv h3{font-family:Anton,sans-serif;text-transform:uppercase;font-weight:400;font-size:1.6rem;line-height:1}
+.mv p{opacity:.8;font-size:.95rem}
+.mv .go{margin-top:auto;font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);font-size:.9rem;padding-top:8px}
+/* gallery */
+.gal{display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:32px}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,1fr)}}
+.gal div{aspect-ratio:3/4;border-radius:6px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gal div:hover img{transform:scale(1.04)}
+/* speaking */
+.spk{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.spk{grid-template-columns:.85fr 1.15fr}}
+.key{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:1.9rem;line-height:1.2;margin:18px 0;border-left:4px solid var(--gold);padding-left:18px}
+.topics{list-style:none;padding:0;margin:18px 0 26px}
+.topics li{border-top:1px solid var(--line);padding:12px 0;display:flex;gap:14px}
+.topics li:last-child{border-bottom:1px solid var(--line)}
+.topics b{font-family:Anton,sans-serif;font-weight:400;color:var(--goldink)}
+/* final */
+.final{background:var(--navy);color:var(--ivory);text-align:center}
+.final h2 .it{color:var(--gold)}
+.final p{max-width:48ch;margin:18px auto 28px;opacity:.85}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:34px}
+.socials a{border:1px solid rgba(251,246,234,.25);border-radius:999px;padding:8px 16px;text-decoration:none;font-size:.85rem}
+.socials a:hover{border-color:var(--gold);color:var(--gold)}
+footer{background:var(--navy);color:rgba(251,246,234,.6);border-top:1px solid rgba(251,246,234,.12);padding:22px 0;font-size:.8rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+
+<div class="bar">Free every week: Maxx With AI <a href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">Get it →</a></div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><small>AI WITH</small>Zuleema</a>
+    <div class="menu">
+      <a href="#about">About</a>
+      <a href="#moves">Work with me</a>
+      <a href="#speaking">Speaking</a>
+    </div>
+    <a class="cta sm" href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">Free AI guides</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="bg" src="/images/hero.jpg" alt="Zuleema Isaac in her office">
+  <div class="wrap">
+    <h1 class="disp">Hey, <span class="it">I'm</span><br>Zuleema</h1>
+    <div class="notes label">
+      <span>Founder, Isaac &amp; Co.</span>
+      <span>Former salon owner</span>
+      <span>Commencement speaker</span>
+    </div>
+    <p class="tag">I teach founders and professionals how to work faster and earn more with AI.</p>
+    <div class="row">
+      <a class="cta gold" href="#moves">Pick your next move</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · </div></div>
+
+<section id="about">
+  <div class="wrap intro">
+    <div>
+      <h2 class="disp">Making AI <span class="it">work for you</span></h2>
+      <p class="big" style="margin-top:22px">Former salon owner who traded silk presses for business processes. Now I run Isaac &amp; Co., an AI firm, and teach founders and professionals how to work faster and earn more with AI.</p>
+      <p>I ran my own salon on Main Street in Laurel, Maryland. The ceiling is what got me. My money stopped the minute I put the flat iron down. My daughter is the reason I changed course.</p>
+      <p>I'm not a developer. I build AI systems for real businesses, I test every tool on my own work first, and I tell you which ones were worth it. When something flops, I say that too.</p>
+    </div>
+    <div class="frame"><img src="/images/desk-bts.jpg" alt="Zuleema at her desk working with two laptops and a monitor" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="moves" id="moves">
+  <div class="wrap">
+    <h2 class="disp">Pick your <span class="it">next move</span></h2>
+    <div class="mv">
+      <a href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">
+        <div class="ph"><img src="/images/shoot-bts.jpg" alt="Zuleema laughing at a café table with her laptop" loading="lazy"></div>
+        <div class="tx"><span class="num">01</span><h3>Start free</h3><p>Grab a free AI guide and get Maxx With AI every week. Learn to work faster and earn more with AI, one build at a time.</p><span class="go">Get a free guide →</span></div>
+      </a>
+      <a href="https://theaiincomegirl.com/membership" target="_blank" rel="noopener">
+        <div class="ph"><img src="/images/studio.jpg" alt="Zuleema in an ivory suit holding a laptop" loading="lazy"></div>
+        <div class="tx"><span class="num">02</span><h3>The AI Income Maxx Club</h3><p>Where founders and professionals use AI to grow our income, our time and our life. Weekly lives. Real AI builds. A community leveling up with you.</p><span class="go">Join for $47/mo →</span></div>
+      </a>
+      <a href="https://isaacandco.co" target="_blank" rel="noopener">
+        <div class="ph"><img src="/images/strategy.jpg" alt="Zuleema mapping a workflow on a whiteboard" loading="lazy"></div>
+        <div class="tx"><span class="num">03</span><h3>Isaac &amp; Co.</h3><p>For businesses. We find the work a system should be doing, then build it, so your team works faster and your business earns more.</p><span class="go">Book a call →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="speaking">
+  <div class="wrap spk">
+    <div class="frame"><img src="/images/stage.jpg" alt="Zuleema speaking on stage" loading="lazy"></div>
+    <div>
+      <h2 class="disp">Bring me to <span class="it">your stage</span></h2>
+      <p style="margin-top:18px;font-size:1.05rem">I spoke at the University of Baltimore's commencement. I talk about AI the way a small business owner uses it: what it actually costs and what it actually saves.</p>
+      <p class="key">What a small business owner knows about AI that tech companies miss.</p>
+      <ul class="topics">
+        <li><b>01</b>Practical AI for people who aren't engineers</li>
+        <li><b>02</b>Using AI to work faster and earn more, at work or in your own business</li>
+        <li><b>03</b>AI for solo founders and small businesses</li>
+        <li><b>04</b>AI in the beauty industry, from a former salon owner</li>
+      </ul>
+      <a class="cta" href="mailto:hi@theaiincomegirl.com?subject=Speaking%20inquiry%20for%20Zuleema%20Isaac">Send a speaking inquiry</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="disp">Behind <span class="it">the scenes</span></h2>
+    <div class="gal">
+      <div><img src="/images/desk-bts.jpg" alt="" loading="lazy"></div>
+      <div><img src="/images/shoot-bts.jpg" alt="" loading="lazy"></div>
+      <div><img src="/images/strategy.jpg" alt="" loading="lazy"></div>
+      <div><img src="https://theaiincomegirl.com/images/story/behind-the-chair.jpg" alt="Zuleema in her salon" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="disp">Work faster. <span class="it">Earn more.</span></h2>
+    <p>Get Maxx With AI free every week, and learn how founders and professionals work faster and earn more with AI.</p>
+    <a class="cta gold" href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">Get Maxx With AI, free</a>
+    <div class="socials">
+      <a href="https://instagram.com/zuleemamalya" target="_blank" rel="noopener">Instagram @zuleemamalya</a>
+      <a href="https://instagram.com/theaiincomegirl" target="_blank" rel="noopener">Instagram @theaiincomegirl</a>
+      <a href="https://www.youtube.com/@ZuleemaMalya" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/in/zuleemaisaac" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://theaiincomegirl.com" target="_blank" rel="noopener">The AI Income Girl</a>
+      <a href="https://isaacandco.co" target="_blank" rel="noopener">Isaac &amp; Co.</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© Zuleema Isaac, 2026</span><a href="mailto:hi@theaiincomegirl.com">hi@theaiincomegirl.com</a></div>
+</footer>
+</body>
+</html>
