@@ -104,6 +104,70 @@ h2 .it{color:var(--goldink);font-size:.85em}
 .socials a:hover{border-color:var(--gold);color:var(--gold)}
 footer{background:var(--navy);color:rgba(251,246,234,.6);border-top:1px solid rgba(251,246,234,.12);padding:22px 0;font-size:.8rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* ===== motion layer (modeled on the reference video) ===== */
+.hero img.bg{will-change:transform;transform-origin:center 30%}
+.notes span:before{content:none}
+.notes svg{width:34px;height:22px;flex:none;color:var(--gold)}
+.notes svg path{stroke-dasharray:60;stroke-dashoffset:60;animation:draw .9s .6s ease forwards}
+.notes span:nth-child(2) svg path{animation-delay:.8s}.notes span:nth-child(3) svg path{animation-delay:1s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero .notes,.hero p.tag,.hero .row{animation:rise .9s .25s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+/* echo reveal: stacked ghost copies that collapse into the heading */
+.echo{opacity:0;transform:translateY(36px)}
+.echo.in{animation:echo 1.1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes echo{
+ 0%{opacity:0;transform:translateY(36px);text-shadow:0 14px 0 rgba(201,168,76,.35),0 28px 0 rgba(201,168,76,.2),0 42px 0 rgba(201,168,76,.1)}
+ 45%{opacity:1}
+ 100%{opacity:1;transform:none;text-shadow:0 0 0 rgba(201,168,76,0),0 0 0 rgba(201,168,76,0),0 0 0 rgba(201,168,76,0)}}
+.fade{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.fade.in{opacity:1;transform:none}
+/* marquee in italic serif like the reference */
+.marquee div{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;text-transform:none;font-size:1.7rem;letter-spacing:0}
+/* floating AI bubbles around the intro */
+#about{position:relative;overflow:hidden}
+.bub{position:absolute;width:62px;height:62px;border-radius:50%;background:#fff;box-shadow:0 8px 24px rgba(28,31,46,.12);display:grid;place-items:center;color:var(--navy);z-index:0;animation:bob 6s ease-in-out infinite;will-change:transform}
+.bub svg{width:28px;height:28px}
+.bub.g{color:var(--goldink)}
+.b1{left:3%;top:14%}.b2{left:44%;top:6%;animation-delay:-2s}.b3{left:47.5%;top:68%;animation-delay:-4s}.b4{right:3%;top:40%;animation-delay:-1s}.b5{right:2%;bottom:5%;animation-delay:-3s}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+#about .wrap{position:relative;z-index:1}
+@media(max-width:859px){.b2,.b3,.b4,.b5{display:none}.bub{width:48px;height:48px}.bub svg{width:22px;height:22px}.b1{left:auto;right:4%;top:2%}.b3{bottom:auto;top:42%;left:auto;right:4%}}
+/* pick your next move: sticky photo that swaps as you scroll */
+.mv2{display:grid;gap:40px;margin-top:36px}
+@media(min-width:860px){.mv2{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.stick{display:none}
+@media(min-width:860px){.stick{display:block;position:sticky;top:110px;aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.stick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:0;transform:scale(1.06);transition:opacity .7s ease,transform 1.2s ease}
+.stick img.on{opacity:1;transform:none}}
+.mvi{border-top:1px solid rgba(251,246,234,.18);padding:34px 0 40px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;text-decoration:none}
+@media(min-width:860px){.mvi{min-height:62vh;align-content:center}}
+.mvi .num{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.6rem;color:var(--gold);line-height:1.2}
+.mvi h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1;color:var(--gold)}
+.mvi p{grid-column:2;opacity:.8;max-width:46ch}
+.mvi .go{grid-column:2;font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin-top:10px}
+.mvi .go span{display:inline-block;transition:transform .2s}.mvi:hover .go span{transform:translateX(6px)}
+.mvi .mob{grid-column:1/-1;aspect-ratio:4/3;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.mvi .mob img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+@media(min-width:860px){.mvi .mob{display:none}}
+/* guides grid */
+.gtop{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.gtop p{max-width:30ch;color:var(--soft);font-size:.95rem}
+.ggrid{display:grid;margin-top:36px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+@media(min-width:760px){.ggrid{grid-template-columns:1fr 1fr}}
+.gcard{display:flex;flex-direction:column;gap:12px;padding:34px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;transition:background .35s ease,color .35s ease}
+.gcard h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.7rem;line-height:1.02}
+.gcard p{color:var(--soft);font-size:.95rem;transition:color .35s}
+.gcard .go{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:var(--goldink);margin-top:auto;transition:color .35s}
+.gcard:hover{background:var(--navy);color:var(--ivory)}
+.gcard:hover p{color:rgba(251,246,234,.8)}.gcard:hover .go{color:var(--gold)}
+/* giant footer wordmark */
+.word{background:var(--navy);color:var(--ivory);padding:30px 0 10px;overflow:hidden}
+.word div{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(3rem,11.5vw,10.5rem);line-height:.9;white-space:nowrap;text-align:center}
+.word .it{color:var(--gold);font-size:.8em}
+@media(prefers-reduced-motion:reduce){.echo,.fade{opacity:1!important;transform:none!important;animation:none!important}.bub,.hero h1,.hero .notes,.hero p.tag,.hero .row,.notes svg path{animation:none!important;stroke-dashoffset:0}.stick img{transition:none}}
 </style>
 </head>
 <body>
@@ -117,6 +181,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <a href="#about">About</a>
       <a href="#moves">Work with me</a>
       <a href="#speaking">Speaking</a>
+      <a href="#guides">Free guides</a>
     </div>
     <a class="cta sm" href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">Free AI guides</a>
   </div>
@@ -127,9 +192,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap">
     <h1 class="disp">Hey, <span class="it">I'm</span><br>Zuleema</h1>
     <div class="notes label">
-      <span>Founder, Isaac &amp; Co.</span>
-      <span>Former salon owner</span>
-      <span>Commencement speaker</span>
+      <span><svg viewBox="0 0 34 22" fill="none" aria-hidden="true"><path d="M2 4c6 9 14 13 27 12m0 0-5-5m5 5-6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Founder, Isaac &amp; Co.</span>
+      <span><svg viewBox="0 0 34 22" fill="none" aria-hidden="true"><path d="M2 4c6 9 14 13 27 12m0 0-5-5m5 5-6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Former salon owner</span>
+      <span><svg viewBox="0 0 34 22" fill="none" aria-hidden="true"><path d="M2 4c6 9 14 13 27 12m0 0-5-5m5 5-6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Commencement speaker</span>
     </div>
     <p class="tag">I teach founders and professionals how to work faster and earn more with AI.</p>
     <div class="row">
@@ -141,10 +206,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <div class="marquee" aria-hidden="true"><div>Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · Work faster · Earn more · With AI · </div></div>
 
 <section id="about">
+  <div class="bub b1" data-par="-.12" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><div class="bub g b2" data-par="-.2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8"/></svg></div><div class="bub b3" data-par="-.08" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></div><div class="bub g b4" data-par="-.16" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div class="bub b5" data-par="-.1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
   <div class="wrap intro">
     <div>
-      <h2 class="disp">Making AI <span class="it">work for you</span></h2>
-      <p class="big" style="margin-top:22px">Former salon owner who traded silk presses for business processes. Now I run Isaac &amp; Co., an AI firm, and teach founders and professionals how to work faster and earn more with AI.</p>
+      <h2 class="disp echo">Making AI <span class="it">work for you</span></h2>
+      <p class="big fade" style="margin-top:22px">Former salon owner who traded silk presses for business processes. Now I run Isaac &amp; Co., an AI firm, and teach founders and professionals how to work faster and earn more with AI.</p>
       <p>I ran my own salon on Main Street in Laurel, Maryland. The ceiling is what got me. My money stopped the minute I put the flat iron down. My daughter is the reason I changed course.</p>
       <p>I'm not a developer. I build AI systems for real businesses, I test every tool on my own work first, and I tell you which ones were worth it. When something flops, I say that too.</p>
     </div>
@@ -154,20 +220,26 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <section class="moves" id="moves">
   <div class="wrap">
-    <h2 class="disp">Pick your <span class="it">next move</span></h2>
-    <div class="mv">
-      <a href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">
-        <div class="ph"><img src="/images/shoot-bts.jpg" alt="Zuleema laughing at a café table with her laptop" loading="lazy"></div>
-        <div class="tx"><span class="num">01</span><h3>Start free</h3><p>Grab a free AI guide and get Maxx With AI every week. Learn to work faster and earn more with AI, one build at a time.</p><span class="go">Get a free guide →</span></div>
+    <h2 class="disp echo">Pick your <span class="it">next move</span></h2>
+    <div class="mv2">
+      <div class="stick" aria-hidden="true"><img src="/images/shoot-bts.jpg" alt="Zuleema laughing at a café table with her laptop" class="on" loading="lazy"><img src="/images/studio.jpg" alt="Zuleema in an ivory suit holding a laptop" loading="lazy"><img src="/images/strategy.jpg" alt="Zuleema mapping a workflow on a whiteboard" loading="lazy"></div>
+      <div>
+      <a class="mvi fade" data-i="0" href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">
+        <div class="mob"><img src="/images/shoot-bts.jpg" alt="Zuleema laughing at a café table with her laptop" loading="lazy"></div>
+        <span class="num">01</span><h3>Start free</h3>
+        <p>Grab a free AI guide and get Maxx With AI every week. Learn to work faster and earn more with AI, one build at a time.</p><span class="go">Get a free guide <span>→</span></span>
       </a>
-      <a href="https://theaiincomegirl.com/membership" target="_blank" rel="noopener">
-        <div class="ph"><img src="/images/studio.jpg" alt="Zuleema in an ivory suit holding a laptop" loading="lazy"></div>
-        <div class="tx"><span class="num">02</span><h3>The AI Income Maxx Club</h3><p>Where founders and professionals use AI to grow our income, our time and our life. Weekly lives. Real AI builds. A community leveling up with you.</p><span class="go">Join for $47/mo →</span></div>
+      <a class="mvi fade" data-i="1" href="https://theaiincomegirl.com/membership" target="_blank" rel="noopener">
+        <div class="mob"><img src="/images/studio.jpg" alt="Zuleema in an ivory suit holding a laptop" loading="lazy"></div>
+        <span class="num">02</span><h3>The AI Income Maxx Club</h3>
+        <p>Where founders and professionals use AI to grow our income, our time and our life. Weekly lives. Real AI builds. A community leveling up with you.</p><span class="go">Join for $47/mo <span>→</span></span>
       </a>
-      <a href="https://isaacandco.co" target="_blank" rel="noopener">
-        <div class="ph"><img src="/images/strategy.jpg" alt="Zuleema mapping a workflow on a whiteboard" loading="lazy"></div>
-        <div class="tx"><span class="num">03</span><h3>Isaac &amp; Co.</h3><p>For businesses. We find the work a system should be doing, then build it, so your team works faster and your business earns more.</p><span class="go">Book a call →</span></div>
+      <a class="mvi fade" data-i="2" href="https://isaacandco.co" target="_blank" rel="noopener">
+        <div class="mob"><img src="/images/strategy.jpg" alt="Zuleema mapping a workflow on a whiteboard" loading="lazy"></div>
+        <span class="num">03</span><h3>Isaac &amp; Co.</h3>
+        <p>For businesses. We find the work a system should be doing, then build it, so your team works faster and your business earns more.</p><span class="go">Book a call <span>→</span></span>
       </a>
+      </div>
     </div>
   </div>
 </section>
@@ -176,7 +248,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <div class="wrap spk">
     <div class="frame"><img src="/images/stage.jpg" alt="Zuleema speaking on stage" loading="lazy"></div>
     <div>
-      <h2 class="disp">Bring me to <span class="it">your stage</span></h2>
+      <h2 class="disp echo">Bring me to <span class="it">your stage</span></h2>
       <p style="margin-top:18px;font-size:1.05rem">I spoke at the University of Baltimore's commencement. I talk about AI the way a small business owner uses it: what it actually costs and what it actually saves.</p>
       <p class="key">What a small business owner knows about AI that tech companies miss.</p>
       <ul class="topics">
@@ -192,8 +264,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <section style="padding-top:0">
   <div class="wrap">
-    <h2 class="disp">Behind <span class="it">the scenes</span></h2>
-    <div class="gal">
+    <h2 class="disp echo">Behind <span class="it">the scenes</span></h2>
+    <div class="gal fade">
       <div><img src="/images/desk-bts.jpg" alt="" loading="lazy"></div>
       <div><img src="/images/shoot-bts.jpg" alt="" loading="lazy"></div>
       <div><img src="/images/strategy.jpg" alt="" loading="lazy"></div>
@@ -202,9 +274,21 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </section>
 
+<section id="guides">
+  <div class="wrap">
+    <div class="gtop"><h2 class="disp echo">Recent <span class="it">free</span> guides</h2><p>Step-by-step AI guides you can follow tonight, from setup to your first real build.</p></div>
+    <div class="ggrid">
+      <a class="gcard fade" href="https://theaiincomegirl.com/resources/build-your-own-ai-assistant" target="_blank" rel="noopener"><h3>Build your own AI assistant</h3><p>An assistant that reads your morning out loud and keeps its memory in notes you can read. Free tools, built one evening at a time.</p><span class="go">Read guide →</span></a>
+      <a class="gcard fade" href="https://theaiincomegirl.com/resources/edit-videos-with-ai" target="_blank" rel="noopener"><h3>Edit your videos with AI</h3><p>How I get motion graphics on my videos without hiring an editor. You paste links and answer questions. The AI does the building.</p><span class="go">Read guide →</span></a>
+      <a class="gcard fade" href="https://theaiincomegirl.com/resources/chatgpt-interactive-answers" target="_blank" rel="noopener"><h3>Make ChatGPT build your pricing calculator</h3><p>Get a working calculator for your pricing math, from your phone, on the free plan.</p><span class="go">Read guide →</span></a>
+      <a class="gcard fade" href="https://theaiincomegirl.com/resources/six-moves-worksheet" target="_blank" rel="noopener"><h3>The 6 moves that got me out of the chair</h3><p>A free worksheet for anyone starting over with AI, with fill-in pages and copy-paste prompts.</p><span class="go">Read guide →</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="final">
   <div class="wrap">
-    <h2 class="disp">Work faster. <span class="it">Earn more.</span></h2>
+    <h2 class="disp echo">Work faster. <span class="it">Earn more.</span></h2>
     <p>Get Maxx With AI free every week, and learn how founders and professionals work faster and earn more with AI.</p>
     <a class="cta gold" href="https://theaiincomegirl.com/freebies" target="_blank" rel="noopener">Get Maxx With AI, free</a>
     <div class="socials">
@@ -218,8 +302,24 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </section>
 
+<div class="word" aria-hidden="true"><div class="echo">AI <span class="it">with</span> Zuleema</div></div>
 <footer>
   <div class="wrap"><span>© Zuleema Isaac, 2026</span><a href="mailto:hi@theaiincomegirl.com">hi@theaiincomegirl.com</a></div>
 </footer>
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});
+document.querySelectorAll('.echo,.fade').forEach(function(el){io.observe(el)});
+var imgs=document.querySelectorAll('.stick img');
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=+e.target.dataset.i;imgs.forEach(function(im,k){im.classList.toggle('on',k===i)})}})},{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('.mvi').forEach(function(el){io2.observe(el)});
+if(reduce)return;
+var hero=document.querySelector('.hero img.bg'),bubs=document.querySelectorAll('[data-par]'),about=document.getElementById('about'),tick=false;
+function frame(){var y=scrollY;if(hero&&y<innerHeight*1.2){hero.style.transform='translateY('+(y*.25)+'px) scale('+(1+y*.0002)+')'}
+var r=about.getBoundingClientRect();bubs.forEach(function(b){b.style.transform='translateY('+(r.top*+b.dataset.par)+'px)'});tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(frame)}},{passive:true});frame();
+})();
+</script>
 </body>
 </html>
