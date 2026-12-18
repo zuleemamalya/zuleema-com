@@ -153,6 +153,11 @@ h2 .it{color:var(--goldink);font-size:.85em}
 .topics li{border-top:1px solid var(--line);padding:12px 0;display:flex;gap:14px}
 .topics li:last-child{border-bottom:1px solid var(--line)}
 .topics b{font-family:Anton,sans-serif;font-weight:400;color:var(--goldink)}
+button.cta{border:0;cursor:pointer}
+.inq{margin-top:18px;padding:18px;border:1px solid var(--line);border-radius:8px}
+.inq p{margin:0 0 14px}
+.inq-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cta.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);padding:10px 16px;font-size:.9rem}
 /* final */
 .final{background:var(--navy);color:var(--ivory);text-align:center}
 .final h2 .it{color:var(--gold)}
@@ -309,7 +314,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="frame"><img src="/images/stage.jpg" alt="Zuleema speaking on stage" loading="lazy"></div>
     <div>
       <h2 class="disp echo">Bring me to <span class="it">your stage</span></h2>
-      <p style="margin-top:18px;font-size:1.05rem">I spoke at the University of Baltimore's commencement. I talk about AI the way a small business owner uses it: what it actually costs and what it actually saves.</p>
+      <p style="margin-top:18px;font-size:1.05rem">I've spent my whole career in front of people, teaching and mentoring. Then I gave the student commencement speech at the University of Baltimore, and I saw how much one talk can move a room. My love for speaking has grown every year since.</p>
+      <p style="margin-top:14px;font-size:1.05rem">I've spoken to high school and college students, professors and teachers, and business owners and founders. I also run hands-on workshops where people bring their laptops and leave with real results.</p>
       <p class="key">What a small business owner knows about AI that tech companies miss.</p>
       <ul class="topics">
         <li><b>01</b>Practical AI for people who aren't engineers</li>
@@ -317,7 +323,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
         <li><b>03</b>AI for solo founders and small businesses</li>
         <li><b>04</b>AI in the beauty industry, from a former salon owner</li>
       </ul>
-      <a class="cta" href="mailto:hi@theaiincomegirl.com?subject=Speaking%20inquiry%20for%20Zuleema%20Isaac">Send a speaking inquiry</a>
+      <button class="cta" type="button" id="spkBtn" aria-expanded="false" aria-controls="spkBox">Send a speaking inquiry</button>
+      <div class="inq" id="spkBox" hidden>
+        <p>Email me at <b>hi@theaiincomegirl.com</b> with your event, date and audience.</p>
+        <div class="inq-btns">
+          <a class="cta ghost" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;to=hi@theaiincomegirl.com&amp;su=Speaking%20inquiry%20for%20Zuleema%20Isaac">Open in Gmail</a>
+          <a class="cta ghost" href="mailto:hi@theaiincomegirl.com?subject=Speaking%20inquiry%20for%20Zuleema%20Isaac">Open my mail app</a>
+          <button class="cta ghost" type="button" id="spkCopy">Copy email</button>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -380,6 +394,11 @@ function frame(){var y=scrollY;if(hero&&y<innerHeight*1.2){hero.style.transform=
 var r=about.getBoundingClientRect();bubs.forEach(function(b){b.style.transform='translateY('+(r.top*+b.dataset.par)+'px)'});tick=false}
 addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(frame)}},{passive:true});frame();
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('spkBtn'),x=document.getElementById('spkBox'),c=document.getElementById('spkCopy');
+b.addEventListener('click',function(){var o=x.hidden;x.hidden=!o;b.setAttribute('aria-expanded',o)});
+c.addEventListener('click',function(){navigator.clipboard.writeText('hi@theaiincomegirl.com').then(function(){c.textContent='Copied'})})})();
 </script>
 </body>
 </html>
