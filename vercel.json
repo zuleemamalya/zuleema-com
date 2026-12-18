@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/option-b.html", "destination": "/", "permanent": false },
+    { "source": "/option-b", "destination": "/", "permanent": false }
+  ]
+}
