@@ -1,6 +1,30 @@
 {
   "redirects": [
-    { "source": "/option-b.html", "destination": "/", "permanent": false },
-    { "source": "/option-b", "destination": "/", "permanent": false }
+    {
+      "source": "/option-b.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/option-b",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/resume.pdf",
+      "destination": "/Zuleema-Isaac-Resume.pdf",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/Zuleema-Isaac-Resume.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Zuleema-Isaac-Resume.pdf\""
+        }
+      ]
+    }
   ]
 }
