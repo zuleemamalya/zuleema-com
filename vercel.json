@@ -12,17 +12,22 @@
     },
     {
       "source": "/resume.pdf",
-      "destination": "/Zuleema-Isaac-Resume.pdf",
+      "destination": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/Zuleema-Isaac-Resume.pdf",
+      "destination": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
       "permanent": false
     }
   ],
   "headers": [
     {
-      "source": "/Zuleema-Isaac-Resume.pdf",
+      "source": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
       "headers": [
         {
           "key": "Content-Disposition",
-          "value": "inline; filename=\"Zuleema-Isaac-Resume.pdf\""
+          "value": "inline; filename=\"Zuleema Isaac Resume AI Business Operations Consultant.pdf\""
         }
       ]
     }
