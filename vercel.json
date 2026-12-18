@@ -1,6 +1,35 @@
 {
   "redirects": [
-    { "source": "/option-b.html", "destination": "/", "permanent": false },
-    { "source": "/option-b", "destination": "/", "permanent": false }
+    {
+      "source": "/option-b.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/option-b",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/resume.pdf",
+      "destination": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
+      "permanent": false
+    },
+    {
+      "source": "/Zuleema-Isaac-Resume.pdf",
+      "destination": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/Zuleema-Isaac-Resume-AI-Business-Operations-Consultant.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "inline; filename=\"Zuleema Isaac Resume AI Business Operations Consultant.pdf\""
+        }
+      ]
+    }
   ]
 }
