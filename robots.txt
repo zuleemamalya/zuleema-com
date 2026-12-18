@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /resume/
 
-Sitemap: https://zuleema.com/sitemap.xml
+Sitemap: https://www.zuleema.com/sitemap.xml
