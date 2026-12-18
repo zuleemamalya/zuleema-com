@@ -86,8 +86,8 @@ img{display:block;max-width:100%}
 .bar a{color:var(--gold);text-decoration:none;margin-left:6px}
 nav{background:var(--ivory);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.3rem;text-decoration:none;letter-spacing:.02em}
-.logo small{font-family:"DM Sans";font-size:.6rem;letter-spacing:.14em;color:var(--goldink);margin-right:6px;vertical-align:middle}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.3rem;text-decoration:none;letter-spacing:.02em;display:flex;flex-direction:column-reverse;line-height:1}
+.logo small{font-family:"DM Sans";font-size:.56rem;font-weight:700;letter-spacing:.14em;color:var(--goldink);margin-top:4px}
 .menu{display:none;gap:22px}
 .menu a{font-family:Anton,sans-serif;text-transform:uppercase;font-size:.85rem;letter-spacing:.06em;text-decoration:none}
 .menu a:hover{color:var(--goldink)}
@@ -234,7 +234,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><small>AI WITH</small>Zuleema</a>
+    <a class="logo" href="#top" aria-label="Zuleema, aka The AI Income Girl"><small>AKA THE AI INCOME GIRL</small>Zuleema</a>
     <div class="menu">
       <a href="#about">About</a>
       <a href="#moves">Work with me</a>
