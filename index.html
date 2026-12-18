@@ -206,8 +206,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  100%{opacity:1;transform:none;text-shadow:0 0 0 rgba(201,168,76,0),0 0 0 rgba(201,168,76,0),0 0 0 rgba(201,168,76,0)}}
 .fade{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .fade.in{opacity:1;transform:none}
-/* marquee in italic serif like the reference */
-.marquee div{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;text-transform:none;font-size:1.7rem;letter-spacing:0}
+/* ticker: bold Anton with gold-on-navy CTA chips */
+a.marquee{display:block;text-decoration:none;cursor:pointer}
+.marquee div{font-family:Anton,sans-serif;font-style:normal;text-transform:uppercase;font-size:1.35rem;letter-spacing:.05em;animation-duration:36s}
+.marquee:hover div{animation-play-state:paused}
+.marquee .t{margin:0 18px}
+.marquee .s{display:inline-block;font-size:.9rem;vertical-align:middle;margin:0 6px}
+.marquee .c{display:inline-block;background:var(--navy);color:var(--gold);padding:6px 14px 5px;border-radius:999px;font-size:1.05rem;margin:0 14px;vertical-align:middle}
 /* floating AI bubbles around the intro */
 #about{position:relative;overflow:hidden}
 .bub{position:absolute;width:62px;height:62px;border-radius:50%;background:#fff;box-shadow:0 8px 24px rgba(28,31,46,.12);display:grid;place-items:center;color:var(--navy);z-index:0;animation:bob 6s ease-in-out infinite;will-change:transform}
@@ -287,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · Maxx With AI · Higher income. Happier life. Hotter you. · </div></div>
+<a class="marquee" href="https://theaiincomegirl.com/membership" target="_blank" rel="noopener" aria-label="Join The AI Income Maxx Club for $67 a month"><div aria-hidden="true"><span class="t">The AI Income Maxx Club</span><span class="s">✦</span><span class="c">Join for $67/mo →</span><span class="s">✦</span><span class="t">Maxx With AI</span><span class="s">✦</span><span class="t">Higher income. Happier life. Hotter you.</span><span class="s">✦</span><span class="t">The AI Income Maxx Club</span><span class="s">✦</span><span class="c">Join for $67/mo →</span><span class="s">✦</span><span class="t">Maxx With AI</span><span class="s">✦</span><span class="t">Higher income. Happier life. Hotter you.</span><span class="s">✦</span><span class="t">The AI Income Maxx Club</span><span class="s">✦</span><span class="c">Join for $67/mo →</span><span class="s">✦</span><span class="t">Maxx With AI</span><span class="s">✦</span><span class="t">Higher income. Happier life. Hotter you.</span><span class="s">✦</span><span class="t">The AI Income Maxx Club</span><span class="s">✦</span><span class="c">Join for $67/mo →</span><span class="s">✦</span><span class="t">Maxx With AI</span><span class="s">✦</span><span class="t">Higher income. Happier life. Hotter you.</span><span class="s">✦</span></div></a>
 
 <section id="about">
   <div class="bub b1" data-par="-.12" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><div class="bub g b2" data-par="-.2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 10h8"/></svg></div><div class="bub b3" data-par="-.08" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></div><div class="bub g b4" data-par="-.16" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div class="bub b5" data-par="-.1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div>
